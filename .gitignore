@@ -28,3 +28,4 @@ assets/*
 .vscode/settings.json
 .DS_Store
 Thumbs.db
+data/.hmac_secret.key
